@@ -1,0 +1,31 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# other
+eclipse
+run
+runs
+run-data
+
+repo
+
+# gradle
+.gradle/
+build/
+/.vscode/
+/.idea/
+
+# compiled classes
+*.class
